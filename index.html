@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emergency hotline</title>
+    <!-- font awesome -->
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- daisyUI cdn -->
+     <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <!-- tailwind cdn -->
+     <script src="https://cdn.tailwindcss.com"></script>
+     
+</head>
+<body class="bg-[#F5FFF6]">
+    <nav>
+        <div id="nav-container" class=" w-full h-[100%] flex justify-between items-center bg-white">
+            <div id="logo" class="flex justify-center items-center">
+                <img class="w-[50px] h-[50px]" src="assets/logo.png" alt="">
+                <h1 class="title ml-1 font-bold text-green-800 ">Emergency <br>Service</h1>
+            </div>
+            <div class="left-nev-btn flex justify-center items-center gap-1">
+                <div class="icon-1 flex justify-center items-center w-[123px] h-[52px] rounded-2xl bg-[#ECFFF0]">
+                    <p id="heart-count-btn">0</p>
+                    <img class="w-[30px] h-[30px] ml-1" src="assets/heart.png" alt="">
+                </div>
+                <div class="icon-2 flex justify-center items-center w-[123px] h-[52px] rounded-2xl bg-[#ECFFF0]">
+                    <p>0</p>
+                    <img class="w-[30px] h-[30px] ml-1" src="assets/coin.png" alt="">
+                </div>
+                <div class="icon-3 w-[123px] h-[52px] text-center">
+                    <button class="btn bg-green-700
+                     text-white w-[123px] h-[52px] p-2"><span>0</span>Primary</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <!-- banner section -->
+    <section>
+        <div class="banner-container w-full h-[239px] bg-[#01593D] text-center ">
+            <div class="ml-[631px] mt-[16px]">
+                <img class="w-[92px] h-[92px] " src="assets/logo.png" alt="">
+            </div>
+            <div class="mt-2">
+                <h1 class="banner-title font-extrabold text-white">Emergency Service Directory</h1>
+                <p class="banner-sub text-white">Government Emergency Services at Your Fingertip – A Project by  Government of the People’s Republic of Bangladesh</p>
+            </div>
+        </div>
+    </section> 
+    <!-- card section -->
+     <section>
+        <div class="card-container bg-[#F5FFF6] mx-w-[1800px] h-[700px]  flex justify-between ml-5 mt-40 ">    
+           <div class="card-wrapper w-1400px grid grid-cols-3 grid-rows-3 gap-4 ">
+                <div class=" card-1 w-[300px] shadow-md bg-white p-2 ">
+                    <div class="flex justify-between items-center">
+                        <img class="w-[32px] h-[32px]" src="assets/emergency.png" alt="">
+                        <i id="add-heart" class="fa-regular fa-heart"></i>
+                    </div>
+                        <div class="mt-1">
+                            <h2>National Emergency Number</h2>
+                            <p>National Emergency</p>
+                        </div>
+                        <div class="mt-1">
+                            <h2>999</h2>
+                            <p>All</p>
+                        </div>
+                        <div class="mt-1">
+                            <button class="btn btn-neutral bg-[#F5FFF6] w-[120px] h-[40px] font-bold">Copy</button>
+                            <button id="btn-call" class="btn btn-primary w-[120px] h-[40px] font-bold bg-green-600 text-white">Call</button>
+                        </div>
+
+                </div>
+                <div class=" card-2 w-[300px] shadow-md bg-white p-2 ">
+                    <div class="flex justify-between items-center">
+                        <img class="w-[32px] h-[32px]" src="assets/police.png" alt="">
+                        <i id="add-heart-02" class="fa-regular fa-heart"></i>
+                    </div>
+                        <div class="mt-1">
+                            <h2>National Emergency Number</h2>
+                            <p>National Emergency</p>
+                        </div>
+                        <div class="mt-1">
+                            <h2>999</h2>
+                            <p>All</p>
+                        </div>
+                        <div class="mt-1">
+                            <button class="btn btn-neutral bg-[#F5FFF6] w-[120px] h-[40px] font-bold">Copy</button>
+                            <button class="btn btn-primary w-[120px] h-[40px] font-bold bg-green-600 text-white">Call</button>
+                        </div>
+
+                </div>
+                <div class=" card-3 w-[300px] shadow-md bg-white p-2 ">
+                    <div class="flex justify-between items-center">
+                        <img class="w-[32px] h-[32px]" src="assets/fire-service.png" alt="">
+                        <i class=" fa-regular fa-heart"></i>
+                    </div>
+                        <div class="mt-1">
+                            <h2>National Emergency Number</h2>
+                            <p>National Emergency</p>
+                        </div>
+                        <div class="mt-1">
+                            <h2>999</h2>
+                            <p>All</p>
+                        </div>
+                        <div class="mt-1">
+                            <button class="btn btn-neutral bg-[#F5FFF6] w-[120px] h-[40px] font-bold">Copy</button>
+                            <button class="btn btn-primary w-[120px] h-[40px] font-bold bg-green-600 text-white">Call</button>
+                        </div>
+
+                </div>
+                <div class=" card-4 w-[300px] shadow-md bg-white p-2 ">
+                    <div class="flex justify-between items-center">
+                        <img class="w-[32px] h-[32px]" src="assets/ambulance.png" alt="">
+                        <i class=" fa-regular fa-heart"></i>
+                    </div>
+                        <div class="mt-1">
+                            <h2>National Emergency Number</h2>
+                            <p>National Emergency</p>
+                        </div>
+                        <div class="mt-1">
+                            <h2>999</h2>
+                            <p>All</p>
+                        </div>
+                        <div class="mt-1">
+                            <button class="btn btn-neutral bg-[#F5FFF6] w-[120px] h-[40px] font-bold">Copy</button>
+                            <button class="btn btn-primary w-[120px] h-[40px] font-bold bg-green-600 text-white">Call</button>
+                        </div>
+
+                </div>
+                <div class=" card-5 w-[300px] shadow-md bg-white p-2 ">
+                    <div class="flex justify-between items-center">
+                        <img class="w-[32px] h-[32px]" src="assets/emergency.png" alt="">
+                        <i class=" fa-regular fa-heart"></i>
+                    </div>
+                        <div class="mt-1">
+                            <h2>National Emergency Number</h2>
+                            <p>National Emergency</p>
+                        </div>
+                        <div class="mt-1">
+                            <h2>999</h2>
+                            <p>All</p>
+                        </div>
+                        <div class="mt-1">
+                            <button class="btn btn-neutral bg-[#F5FFF6] w-[120px] h-[40px] font-bold">Copy</button>
+                            <button class="btn btn-primary w-[120px] h-[40px] font-bold bg-green-600 text-white">Call</button>
+                        </div>
+
+                </div>
+                <div class=" card-6 w-[300px] shadow-md bg-white p-2 ">
+                    <div class="flex justify-between items-center">
+                        <img class="w-[32px] h-[32px]" src="assets/emergency.png" alt="">
+                        <i class=" fa-regular fa-heart"></i>
+                    </div>
+                        <div class="mt-1">
+                            <h2>National Emergency Number</h2>
+                            <p>National Emergency</p>
+                        </div>
+                        <div class="mt-1">
+                            <h2>999</h2>
+                            <p>All</p>
+                        </div>
+                        <div class="mt-1">
+                            <button class="btn btn-neutral bg-[#F5FFF6] w-[120px] h-[40px] font-bold">Copy</button>
+                            <button class="btn btn-primary w-[120px] h-[40px] font-bold bg-green-600 text-white">Call</button>
+                        </div>
+
+                </div>
+                <div class=" card-7 w-[300px] shadow-md bg-white p-2 ">
+                    <div class="flex justify-between items-center">
+                        <img class="w-[32px] h-[32px]" src="assets/emergency.png" alt="">
+                        <i class=" fa-regular fa-heart"></i>
+                    </div>
+                        <div class="mt-1">
+                            <h2>National Emergency Number</h2>
+                            <p>National Emergency</p>
+                        </div>
+                        <div class="mt-1">
+                            <h2>999</h2>
+                            <p>All</p>
+                        </div>
+                        <div class="mt-1">
+                            <button class="btn btn-neutral bg-[#F5FFF6] w-[120px] h-[40px] font-bold">Copy</button>
+                            <button class="btn btn-primary w-[120px] h-[40px] font-bold bg-green-600 text-white">Call</button>
+                        </div>
+
+                </div>
+                <div class=" card-8 w-[300px] shadow-md bg-white p-2 ">
+                    <div class="flex justify-between items-center">
+                        <img class="w-[32px] h-[32px]" src="assets/emergency.png" alt="">
+                        <i class=" fa-regular fa-heart"></i>
+                    </div>
+                        <div class="mt-1">
+                            <h2>National Emergency Number</h2>
+                            <p>National Emergency</p>
+                        </div>
+                        <div class="mt-1">
+                            <h2>999</h2>
+                            <p>All</p>
+                        </div>
+                        <div class="mt-1">
+                            <button class="btn btn-neutral bg-[#F5FFF6] w-[120px] h-[40px] font-bold">Copy</button>
+                            <button class="btn btn-primary w-[120px] h-[40px] font-bold bg-green-600 text-white">Call</button>
+                        </div>
+
+                </div>
+                <div class=" card-9 w-[300px] shadow-md bg-white p-2 ">
+                    <div class="flex justify-between items-center">
+                        <img class="w-[32px] h-[32px]" src="assets/emergency.png" alt="">
+                        <i class=" fa-regular fa-heart"></i>
+                    </div>
+                        <div class="mt-1">
+                            <h2>National Emergency Number</h2>
+                            <p>National Emergency</p>
+                        </div>
+                        <div class="mt-1">
+                            <h2>999</h2>
+                            <p>All</p>
+                        </div>
+                        <div class="mt-1">
+                            <button class="btn btn-neutral bg-[#F5FFF6] w-[120px] h-[40px] font-bold">Copy</button>
+                            <button class="btn btn-primary w-[120px] h-[40px] font-bold bg-green-600 text-white">Call</button>
+                        </div>
+
+                </div>
+
+           </div> 
+           <div class="aside-bar border-2 border-green-800 w-[400px] h-[600px]bg-slate-400">
+
+           </div> 
+
+        </div>
+     </section>
+
+
+
+
+   <script src="scrpit.js"></script> 
+</body>
+</html>
